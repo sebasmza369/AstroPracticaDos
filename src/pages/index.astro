@@ -1,0 +1,83 @@
+---
+import CardEmpleado from "./components/CardEmpleado.astro"
+---
+
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<link rel="icon" href="/favicon.ico" />
+		<meta name="viewport" content="width=device-width" />
+		<meta name="generator" content={Astro.generator} />
+		<title>Practica dos Astro</title>
+	</head>
+	<body>
+		<main class="container">
+			<h1>Nuestro Equipo</h1>
+			<p class="subtitle">Conoce a los integrantes de la empresa</p>
+
+			<div class="grid-empleados">
+				<CardEmpleado
+					nombre="Ana Gonzalez"
+					puesto="Frontend Developer"
+					experiencia="3"
+				/>
+				<CardEmpleado 
+					nombre="Martín López" 
+					puesto="Backend Developer" 
+					experiencia="5" 
+				/>
+					
+				<CardEmpleado 
+					nombre="Sofía Pérez" 
+					puesto="Diseñadora UX/UI" 
+					experiencia="2" 
+				/>
+					
+				<CardEmpleado 
+					nombre="Juan Rodríguez" 
+					puesto="Full Stack Developer" 
+					experiencia="4" 
+				/>
+					
+				<CardEmpleado 
+					nombre="Carla Fernández" 
+					puesto="Project Manager" 
+					experiencia="6"
+				/>
+			</div>	
+		</main>	
+			
+	</body>
+</html>
+
+<style>
+	
+	body {
+		font-family: Arial, sans-serif;
+		background-color: #f9f9f9;
+		margin: 0;
+		padding: 40px 20px;
+	}
+	.container {
+		max-width: 800px;
+		margin: 0 auto;
+		text-align: center;
+	}
+	h1 {
+		color: #2c3e50;
+		margin-bottom: 5px;
+	}
+	.subtitle {
+		color: #7f8c8d;
+		margin-bottom: 40px;
+	}
+	.grid-empleados {
+		display: flex;
+		flex-direction: column;
+		gap: 15px;
+		max-width: 500px;
+		margin: 0 auto;
+		text-align: left; 
+	}
+</style>
